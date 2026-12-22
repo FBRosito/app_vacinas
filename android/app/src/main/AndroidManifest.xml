@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.example.app_vacinas">
+    package="com.saladevacinas.app">
    <application
         android:label="Sala de Vacinas"
         android:icon="@mipmap/ic_launcher">
